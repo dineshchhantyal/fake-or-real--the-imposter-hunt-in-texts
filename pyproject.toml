@@ -1,0 +1,17 @@
+[project]
+name = "fake-or-real-the-imposter-hunt-in-texts"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "gingerit>=0.0.0.1",
+    "ipykernel>=6.30.1",
+    "kaggle>=1.7.4.5",
+    "language-tool-python>=2.9.4",
+    "nltk>=3.9.1",
+    "numpy>=2.3.2",
+    "pandas>=2.3.1",
+    "spacy>=3.8.7",
+    "textstat>=0.7.8",
+]
